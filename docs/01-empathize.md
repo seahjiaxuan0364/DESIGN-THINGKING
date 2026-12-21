@@ -1,0 +1,74 @@
+# Phase 1 — Empathize
+
+**Project:** Group Assignment & Contribution Workspace (JomKerja) · **Group:** S03-G7 (Tech Titans)  
+**Navigation:** [README](../README.md) · **01 Empathize** · [02 Define →](02-define.md)
+
+> **Phase Goal:** Gather real, firsthand evidence from UTM students about how they currently plan, track, and evaluate group assignments — capturing frustrations, tool fragmentation, and workload fairness issues without jumping to solutions yet.
+
+---
+
+## 1. User Research Summary (Survey & Interviews)
+
+<!-- Summarize sample size, UTM faculties/years represented, survey dates, interview method, and top quantitative/qualitative takeaways once data is collected. -->
+
+| Research Method | Date(s) | Sample Size | Target Group | Evidence Link |
+|---|---|---|---|---|
+| Online Survey (Google Forms) | | | | _[Link chart in `../assets/evidence/`]_ |
+| Semi-Structured Interviews | | | | _[Link notes/photos in `../assets/evidence/`]_ |
+| Campus Observations | | | | _[Link photos in `../assets/evidence/`]_ |
+
+**Key Findings Summary:**
+- _[Add key takeaway 1 backed by real survey/interview data]_
+- _[Add key takeaway 2]_
+- _[Add key takeaway 3]_
+
+---
+
+## 2. Interview & Survey Q&A Log
+
+<!-- Record the core questions asked to UTM students and summarize real responses or anonymized quotes (e.g., P1, P2). -->
+
+| No | Question Asked | Participant(s) | Key Response / Direct Quote | Insight / Pain Point |
+|---|---|---|---|---|
+| 1 | | | | |
+| 2 | | | | |
+| 3 | | | | |
+| 4 | | | | |
+| 5 | | | | |
+| 6 | | | | |
+
+---
+
+## 3. Campus Observation Notes & Photos
+
+<!-- Upload anonymized observation photos to ../assets/evidence/ and link them below with date, location, and observed behavior. -->
+
+| No | Date & Location | Observed Workflow / Behavior | Evidence Photo |
+|---|---|---|---|
+| 1 | | | `![Observation 1](../assets/evidence/campus-observation-01.jpg)` |
+| 2 | | | `![Observation 2](../assets/evidence/campus-observation-02.jpg)` |
+
+---
+
+## 4. Composite Character
+
+<!-- Synthesize your survey, interview, and observation findings into one composite UTM student character. -->
+
+| Attribute | Details (from Team Research) |
+|---|---|
+| **Composite Name & Role** | |
+| **Year / Programme (UTM)** | |
+| **Typical Group Size & Tools Used** | |
+| **Primary Goals** | |
+| **Core Frustrations / Pain Points** | |
+| **Representative Quote** | |
+| **Key Behaviors Observed** | |
+
+---
+
+## 5. Phase Transition Assessment (Empathize → Define)
+
+<!-- Document how the team verified readiness to move into Define (e.g., sufficient student responses, clear recurring patterns, evidence archived). -->
+
+- **Checklist / Readiness Note:** _[Fill in team review notes before starting Phase 2]_
+- **Logged in [`Log activity`](../Log%20activity):** [ ] Yes

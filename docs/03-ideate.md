@@ -1,0 +1,60 @@
+# Phase 3 — Ideate
+
+**Project:** Group Assignment & Contribution Workspace (JomKerja) · **Group:** S03-G7 (Tech Titans)  
+**Navigation:** [← 02 Define](02-define.md) · **03 Ideate** · [04 Prototype →](04-prototype.md)
+
+> **Phase Goal:** Conduct divergent brainstorming, evaluate **3–5 data-based solution concepts** that address the defined user needs, and justify the selected solution for prototyping.
+
+---
+
+## 1. Divergent Brainstorming Notes & Proof
+
+<!-- Document the brainstorming session (date, participants, technique such as Crazy 8s / Mind Mapping / Affinity Clustering) and link whiteboard or sticky-note photos in ../assets/evidence/. -->
+
+- **Session Date:** _[DD MMM YYYY]_
+- **Participants:** _[List attending members]_
+- **Technique Used:** _[e.g., Brainwriting, Affinity Map, How Might We Clustering]_
+- **Brainstorming Evidence Slot:** `![Brainstorming Board](../assets/evidence/brainstorming-board.png)`
+
+**Raw Ideas Captured:**
+- _[Raw idea / cluster 1]_
+- _[Raw idea / cluster 2]_
+- _[Raw idea / cluster 3]_
+
+---
+
+## 2. Data-Based Solution Comparison (3–5 Ideas)
+
+<!-- Compare 3 to 5 distinct data-driven solutions on how they collect, process, and present contribution data, plus pros, cons, and feasibility. -->
+
+| Idea # | Solution Concept | Data Inputs & Processing | Pros | Cons / Risks | Feasibility & Impact |
+|---|---|---|---|---|---|
+| 1 | | | | | |
+| 2 | | | | | |
+| 3 | | | | | |
+| 4 | | | | | |
+| 5 | | | | | |
+
+- **Evaluation Matrix Visual Slot (Optional):** `![Ideation Matrix](../assets/diagrams/ideation-matrix.png)`
+
+---
+
+## 3. Selected Solution Rationale
+
+<!-- Explain which idea (or combination) the team selected and why it best addresses the defined UTM user needs and data-fragmentation problem. -->
+
+- **Selected Solution:** _[Name & concise description]_
+- **Needs Addressed (from `docs/02-define.md`):** _[Reference N1, N2, ...]_
+- **Why This Solution Won:**
+  - _[Reason 1 — alignment with user needs]_
+  - _[Reason 2 — objective data collection & transparency]_
+  - _[Reason 3 — feasibility within campus workflow]_
+
+---
+
+## 4. Phase Transition Assessment (Ideate → Prototype)
+
+<!-- Verify that the selected solution clearly maps to data flows and testable user tasks before prototyping. -->
+
+- **Checklist / Readiness Note:** _[Fill in team review notes before starting Phase 4]_
+- **Logged in [`Log activity`](../Log%20activity):** [ ] Yes

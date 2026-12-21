@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 120" width="430" height="120" fill="none">
+  <g transform="translate(6 0)">
+    <path d="M15 28H57.5L48.5 38.5H25.5V47.5H15V28Z" fill="#F4F4F5"/>
+    <path d="M15 78A20.5 20.5 0 0 0 56 78V59.5L45.5 71.5V78A10 10 0 0 1 25.5 78H15Z" fill="#F4F4F5"/>
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M61.5 53L72 41V57L90 38.5H76.5L85.5 28H105V65C105 88 87 104 61.5 112V53ZM79.5 64.5L94.5 49V65C94.5 69.5 93.8 73.5 92.5 77L79.5 64.5ZM72 71.5L87 86.5C82.5 92 77.5 96 72 99V71.5Z" fill="#F4F4F5"/>
+    <path d="M15 54H30.5L36.5 60L76.5 14H90L36.5 75.5L15 54Z" fill="#0F766E"/>
+  </g>
+  <text x="128" y="81" font-family="'Bricolage Grotesque', 'Geist', system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="60" font-weight="800" letter-spacing="-2.4"><tspan fill="#F4F4F5">Jom</tspan><tspan fill="#0F766E">Kerja</tspan></text>
+</svg>
