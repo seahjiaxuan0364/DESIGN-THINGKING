@@ -16,6 +16,11 @@
 - **Facilitator(s):** _[Member name(s)]_
 - **Evidence Photos Slot:** `![Usability Test](../assets/evidence/usability-test-01.jpg)`
 
+**Facilitator Testing Guidelines (Topic 4):**
+- Let users experience the prototype without explaining it first.
+- Observe what they do and ask open-ended "why" questions.
+- Prototype as if you are right, test as if you are wrong — use findings to refine the prototype or redefine the problem.
+
 | Task # | Scenario / Prompt Given to Participant | Expected Outcome / Success Criteria | Metric Tracked (e.g., Completion, Time, Rating) |
 |---|---|---|---|
 | T1 | | | |

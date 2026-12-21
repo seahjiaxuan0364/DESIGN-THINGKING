@@ -11,6 +11,8 @@
 
 <!-- Summarize sample size, UTM faculties/years represented, survey dates, interview method, and top quantitative/qualitative takeaways once data is collected. -->
 
+> **Empathise Activities (Topic 4):** **Observe** (watch students in context) · **Engage** (interviews & conversations) · **Immerse** (experience group assignment pain firsthand).
+
 | Research Method | Date(s) | Sample Size | Target Group | Evidence Link |
 |---|---|---|---|---|
 | Online Survey (Google Forms) | | | | _[Link chart in `../assets/evidence/`]_ |
@@ -50,7 +52,26 @@
 
 ---
 
-## 4. Composite Character
+## 4. Empathy Map
+
+<!-- Synthesize observations and quotes into the 6-part Empathy Map (Topic 4) before building the composite character. -->
+
+- **Empathy Map Visual Slot:** `![Empathy Map](../assets/diagrams/empathy-map.png)`
+
+| Quadrant / Element | Evidence from UTM Students |
+|---|---|
+| **SAYS** _(quotes)_ | |
+| **THINKS** _(beliefs / worries)_ | |
+| **DOES** _(actions observed)_ | |
+| **FEELS** _(emotions)_ | |
+| **PAINS** | |
+| **GAINS** | |
+
+- **Key Contradictions Between Quadrants:** _[Note any gap between what students say vs. what they actually do or feel]_
+
+---
+
+## 5. Composite Character
 
 <!-- Synthesize your survey, interview, and observation findings into one composite UTM student character. -->
 
@@ -66,7 +87,7 @@
 
 ---
 
-## 5. Phase Transition Assessment (Empathize → Define)
+## 6. Phase Transition Assessment (Empathize → Define)
 
 <!-- Document how the team verified readiness to move into Define (e.g., sufficient student responses, clear recurring patterns, evidence archived). -->
 

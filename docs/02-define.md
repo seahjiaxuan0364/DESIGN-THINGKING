@@ -13,7 +13,7 @@
 > "UTM students face uneven workloads and free-riding in group projects because progress is scattered across tools. Without objective contribution data, deadlines slip and peer grading is unfair."
 
 **Re-framed Point-of-View (POV) Statement (Evidence-Backed):**
-<!-- Fill in after completing Phase 1: [User] needs a way to [verb / need] because [surprising insight from UTM research]. -->
+- **POV Template:** `[User] needs a way to [verb / need] because [surprising insight from UTM research].`
 > _[Write team's re-framed POV statement here]_
 
 **How Might We (HMW) Questions:**
@@ -49,11 +49,11 @@
 
 | Stage | Student Action | Touchpoint / Tool Used | Pain Point / Friction | Emotion | Data Opportunity |
 |---|---|---|---|---|---|
-| 1. Forming Group & Reading Brief | | | | | |
-| 2. Splitting Tasks | | | | | |
-| 3. Executing & Tracking Work | | | | | |
-| 4. Merging & Submitting Deliverables | | | | | |
-| 5. Peer Evaluation & Grading | | | | | |
+| 1. Planning | | | | | |
+| 2. Working | | | | | |
+| 3. Monitoring | | | | | |
+| 4. Submission | | | | | |
+| 5. Evaluation | | | | | |
 
 ---
 

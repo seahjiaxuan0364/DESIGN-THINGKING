@@ -16,6 +16,16 @@
 - **Technique Used:** _[e.g., Brainwriting, Affinity Map, How Might We Clustering]_
 - **Brainstorming Evidence Slot:** `![Brainstorming Board](../assets/evidence/brainstorming-board.png)`
 
+**Brainstorming Rules Checklist (Topic 4):**
+- [ ] One conversation at a time
+- [ ] Go for quantity
+- [ ] Headline
+- [ ] Build on ideas of others
+- [ ] Encourage wild ideas
+- [ ] Be visual
+- [ ] Stay on topic / keep POV visible
+- [ ] Defer judgement
+
 **Raw Ideas Captured:**
 - _[Raw idea / cluster 1]_
 - _[Raw idea / cluster 2]_
@@ -27,13 +37,13 @@
 
 <!-- Compare 3 to 5 distinct data-driven solutions on how they collect, process, and present contribution data, plus pros, cons, and feasibility. -->
 
-| Idea # | Solution Concept | Data Inputs & Processing | Pros | Cons / Risks | Feasibility & Impact |
-|---|---|---|---|---|---|
-| 1 | | | | | |
-| 2 | | | | | |
-| 3 | | | | | |
-| 4 | | | | | |
-| 5 | | | | | |
+| Idea # | Solution Concept | Data Inputs & Processing | Pros | Cons / Risks | Three Lenses (Desirable / Feasible / Viable) | Feasibility & Impact |
+|---|---|---|---|---|---|---|
+| 1 | | | | | | |
+| 2 | | | | | | |
+| 3 | | | | | | |
+| 4 | | | | | | |
+| 5 | | | | | | |
 
 - **Evaluation Matrix Visual Slot (Optional):** `![Ideation Matrix](../assets/diagrams/ideation-matrix.png)`
 
@@ -43,6 +53,7 @@
 
 <!-- Explain which idea (or combination) the team selected and why it best addresses the defined UTM user needs and data-fragmentation problem. -->
 
+- **Shortlist Voting Mix (Topic 4):** _[Tag shortlisted picks: Most Likely to Delight · Most Rational · Most Unexpected]_
 - **Selected Solution:** _[Name & concise description]_
 - **Needs Addressed (from `docs/02-define.md`):** _[Reference N1, N2, ...]_
 - **Why This Solution Won:**

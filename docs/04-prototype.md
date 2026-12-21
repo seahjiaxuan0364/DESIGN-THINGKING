@@ -10,8 +10,9 @@
 ## 1. Low-Fidelity Wireframes
 
 <!-- Upload paper sketches or low-fi wireframes to ../assets/screenshots/ and explain what each screen tests before moving to high-fidelity. -->
+<!-- Topic 4 Prototyping Rules: build with the user in mind, decide what question this prototype answers, label your POV, and keep it rough. -->
 
-| Wireframe # | Screen / Flow | Design Purpose | Image Slot |
+| Wireframe # | Screen / Flow | Question Answered & POV Need (N#) | Image Slot |
 |---|---|---|---|
 | 1 | | | `![Wireframe 1](../assets/screenshots/wireframe-01-overview.png)` |
 | 2 | | | `![Wireframe 2](../assets/screenshots/wireframe-02-tasks.png)` |
