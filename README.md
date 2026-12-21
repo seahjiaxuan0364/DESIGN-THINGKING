@@ -47,7 +47,7 @@ Our project applies the five-stage Design Thinking process (*Empathize, Define, 
 |---|---|---|---|
 | 1 | Muhammad Amir Mujahid Nasrullah bin Imam Sunaryo | A26CS0203  | Leader |
 | 2 | Nur Amni Najiha binti Nor Hizam | | |
-| 3 | Seah Jia Xuan |  |  |
+| 3 | Seah Jia Xuan |A26CS0364  | Project Assistant |
 | 4 | Siti Nuraishah binti Mohd Hatta | | |
 
 ## Deliverables & Deadlines
