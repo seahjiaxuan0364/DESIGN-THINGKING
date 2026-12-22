@@ -35,7 +35,7 @@ Our project applies the five-stage Design Thinking process (*Empathize, Define, 
 | **Lecturer** | Assoc. Prof. Dr. Mohd Shahizan Othman |
 | **Section & Group** | Section 03 · Group S03-G7 (*Tech Titans*) |
 | **Registered Project Title** | Group Assignment & Contribution Workspace |
-| **Prototype Platform** | Figma Interactive Prototype — *JomKerja* (`[Add Figma link]`) |
+| **Prototype Platform** | Figma Interactive Prototype — *JomKerja* ([High-Fi Prototype](https://www.figma.com/proto/XTq5hgKjSCTvnDoUXtBeXt?node-id=6-2&starting-point-node-id=6-2) · [Low-Fi Wireframes](https://www.figma.com/proto/XTq5hgKjSCTvnDoUXtBeXt?node-id=5-2&starting-point-node-id=5-2) · [Editable DFD](assets/diagrams/jomkerja-dfd-level0-level1.drawio)) |
 
 ## Registered Campus Problem
 

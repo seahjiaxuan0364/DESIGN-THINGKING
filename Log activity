@@ -1,12 +1,12 @@
-PROJECT – DESIGN THINKING: CASE STUDY FROM OR TECH
+PROJECT – DESIGN THINKING: GROUP ASSIGNMENT & CONTRIBUTION WORKSPACE (JOMKERJA)
 Group code: S03-G7
 Log activity
 
 | No | Date | Phase | Member | Task | Source / search / AI prompt used | Output / GitHub link |
 |----|------|-------|--------|------|----------------------------------|----------------------|
 | 1  | 21 Dec 2026 | Setup | Muhammad Amir Mujahid Nasrullah bin Imam Sunaryo | Initialized repository structure, Design Thinking phase templates, GitHub issue/PR templates, and asset/deliverable guides | SCST1133 Design Thinking project brief | [README.md](README.md), [docs/](docs/), [.github/](.github/) |
-| 2  |      |       |        |      |                                  |                      |
-| 3  |      |       |        |      |                                  |                      |
+| 2  | 22 Dec 2026 | Prototype | Muhammad Amir Mujahid Nasrullah bin Imam Sunaryo | Designed 4 low-fidelity Figma wireframes (mapped to user needs N1–N7) and balanced Level-0 & Level-1 Data Flow Diagrams in draw.io | Figma, draw.io, SCST1133 Topic 4 notes | [docs/04-prototype.md](docs/04-prototype.md), [assets/diagrams/](assets/diagrams/), [assets/screenshots/](assets/screenshots/) |
+| 3  | 22 Dec 2026 | Prototype | Muhammad Amir Mujahid Nasrullah bin Imam Sunaryo | Built and verified 10-screen clickable High-Fi Figma interactive prototype (JomKerja) with 6 core walkthrough screens ready for Phase 5 testing | Figma Interactive Prototype | [docs/04-prototype.md](docs/04-prototype.md), [Figma Prototype](https://www.figma.com/proto/XTq5hgKjSCTvnDoUXtBeXt?node-id=6-2&starting-point-node-id=6-2) |
 | 4  |      |       |        |      |                                  |                      |
 | 5  |      |       |        |      |                                  |                      |
 | 6  |      |       |        |      |                                  |                      |
