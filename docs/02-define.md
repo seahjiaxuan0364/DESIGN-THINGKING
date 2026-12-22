@@ -27,7 +27,7 @@
 
 <!-- Link persona graphic from ../assets/diagrams/persona-card.png once created, and complete the profile below from Empathize data. -->
 
-- **Persona Visual Slot:** `![User Persona](../assets/diagrams/persona-card.png)`
+![UTM Student Persona & Empathy Map](../assets/diagrams/persona-empathy-map.png)
 
 | Field | Persona Details |
 |---|---|
@@ -45,7 +45,7 @@
 
 <!-- Map the student's current group assignment workflow from forming a team to submitting peer evaluations. Upload visual to ../assets/diagrams/user-journey-map.png. -->
 
-- **Journey Map Visual Slot:** `![User Journey Map](../assets/diagrams/user-journey-map.png)`
+![User Journey Map — Jason Lim](../assets/diagrams/user-journey-map.png)
 
 | Stage | Student Action | Touchpoint / Tool Used | Pain Point / Friction | Emotion | Data Opportunity |
 |---|---|---|---|---|---|

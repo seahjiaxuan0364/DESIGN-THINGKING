@@ -63,6 +63,8 @@ Our project applies the five-stage Design Thinking process (*Empathize, Define, 
 
 ## Design Thinking Documentation
 
+![Design Thinking Process & Assessment Checkpoints](assets/diagrams/design-thinking-process.png)
+
 Each phase template below contains structured headings, rubric prompts, and empty tables to be completed collaboratively by the team with real UTM research and testing evidence.
 
 | Stage | Document | Focus |

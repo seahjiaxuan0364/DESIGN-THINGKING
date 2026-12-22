@@ -15,9 +15,11 @@
 
 | Research Method | Date(s) | Sample Size | Target Group | Evidence Link |
 |---|---|---|---|---|
-| Online Survey (Google Forms) | | | | _[Link chart in `../assets/evidence/`]_ |
+| Online Survey (Google Forms) | | | | [Survey Summary Chart](../assets/evidence/survey-summary-chart.png) |
 | Semi-Structured Interviews | | | | _[Link notes/photos in `../assets/evidence/`]_ |
 | Campus Observations | | | | _[Link photos in `../assets/evidence/`]_ |
+
+![Survey Findings Summary](../assets/evidence/survey-summary-chart.png)
 
 **Key Findings Summary:**
 - _[Add key takeaway 1 backed by real survey/interview data]_
@@ -56,7 +58,7 @@
 
 <!-- Synthesize observations and quotes into the 6-part Empathy Map (Topic 4) before building the composite character. -->
 
-- **Empathy Map Visual Slot:** `![Empathy Map](../assets/diagrams/empathy-map.png)`
+![UTM Student Persona & Empathy Map](../assets/diagrams/persona-empathy-map.png)
 
 | Quadrant / Element | Evidence from UTM Students |
 |---|---|

@@ -45,7 +45,7 @@
 | 4 | | | | | | |
 | 5 | | | | | | |
 
-- **Evaluation Matrix Visual Slot (Optional):** `![Ideation Matrix](../assets/diagrams/ideation-matrix.png)`
+![Ideation Rules, Three Lenses & Solution Evaluation Matrix](../assets/diagrams/ideation-matrix.png)
 
 ---
 
