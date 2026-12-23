@@ -53,7 +53,7 @@
         <mxCell id="f6" value="Commits, revisions, versions&lt;br&gt;&amp;amp; roster CSVs" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;strokeColor=#0F766E;strokeWidth=1.45;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;labelBorderColor=none;exitX=0;exitY=0.723;exitDx=0;exitDy=0;entryX=1;entryY=0.199;entryDx=0;entryDy=0;" edge="1" parent="1" source="e_tools" target="p0">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="f7" value="A4 Contribution Dossier (PDF)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;strokeColor=#0F766E;strokeWidth=1.45;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;labelBorderColor=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="p0" target="e_lecturer">
+        <mxCell id="f7" value="A4 Contribution Report (PDF)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;strokeColor=#0F766E;strokeWidth=1.45;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;labelBorderColor=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="p0" target="e_lecturer">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="f8" value="Cross-Faculty Fairness&lt;br&gt;Comparison Dashboard" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;strokeColor=#0F766E;strokeWidth=1.45;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;labelBorderColor=none;exitX=1;exitY=0.863;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="p0" target="e_coord">
@@ -130,31 +130,31 @@
         <mxCell id="p1" value="1.0  ·  GENERATION &amp;amp; INGESTION" style="swimlane;html=1;rounded=1;arcSize=10;startSize=24;collapsible=0;fillColor=#F0FDFA;swimlaneFillColor=#FFFFFF;strokeColor=#0F766E;strokeWidth=1.7;fontFamily=Helvetica;fontSize=10;fontStyle=1;fontColor=#0F766E;swimlaneLine=1;" vertex="1" parent="1">
           <mxGeometry x="530" y="102" width="275" height="96" as="geometry" />
         </mxCell>
-        <mxCell id="p1_body" value="&lt;b&gt;Parse Brief &amp;amp; Split Tasks&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9.5px;color:#475569;&quot;&gt;Event-driven ingest · tag site_id &amp;amp; mark weights&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=11.5;fontColor=#0F172A;spacing=6;" vertex="1" parent="p1">
+        <mxCell id="p1_body" value="&lt;b&gt;Parse Brief &amp;amp; Split Tasks&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9.5px;color:#475569;&quot;&gt;Save tasks with faculty code &amp;amp; mark weights&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=11.5;fontColor=#0F172A;spacing=6;" vertex="1" parent="p1">
           <mxGeometry x="0" y="24" width="275" height="72" as="geometry" />
         </mxCell>
         <mxCell id="p2" value="2.0  ·  GENERATION &amp;amp; INGESTION" style="swimlane;html=1;rounded=1;arcSize=10;startSize=24;collapsible=0;fillColor=#F0FDFA;swimlaneFillColor=#FFFFFF;strokeColor=#0F766E;strokeWidth=1.7;fontFamily=Helvetica;fontSize=10;fontStyle=1;fontColor=#0F766E;swimlaneLine=1;" vertex="1" parent="1">
           <mxGeometry x="530" y="256" width="275" height="96" as="geometry" />
         </mxCell>
-        <mxCell id="p2_body" value="&lt;b&gt;Aggregate Team Availability&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9.5px;color:#475569;&quot;&gt;Event-driven ingest · compute Bila Free? overlap&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=11.5;fontColor=#0F172A;spacing=6;" vertex="1" parent="p2">
+        <mxCell id="p2_body" value="&lt;b&gt;Aggregate Team Availability&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9.5px;color:#475569;&quot;&gt;Save weekly free hours &amp;amp; rank meeting slots&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=11.5;fontColor=#0F172A;spacing=6;" vertex="1" parent="p2">
           <mxGeometry x="0" y="24" width="275" height="72" as="geometry" />
         </mxCell>
         <mxCell id="p3" value="3.0  ·  INGESTION &amp;amp; CLEANING" style="swimlane;html=1;rounded=1;arcSize=10;startSize=24;collapsible=0;fillColor=#F0FDFA;swimlaneFillColor=#FFFFFF;strokeColor=#0F766E;strokeWidth=1.7;fontFamily=Helvetica;fontSize=10;fontStyle=1;fontColor=#0F766E;swimlaneLine=1;" vertex="1" parent="1">
           <mxGeometry x="530" y="412" width="275" height="114" as="geometry" />
         </mxCell>
-        <mxCell id="p3_body" value="&lt;b&gt;Ingest, Clean &amp;amp; Verify Evidence&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9.5px;color:#475569;&quot;&gt;Daily incremental sync · quality rules · PDPA hash&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=11.5;fontColor=#0F172A;spacing=6;" vertex="1" parent="p3">
+        <mxCell id="p3_body" value="&lt;b&gt;Ingest, Clean &amp;amp; Verify Evidence&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9.5px;color:#475569;&quot;&gt;Daily sync · clean data · hide student IDs&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=11.5;fontColor=#0F172A;spacing=6;" vertex="1" parent="p3">
           <mxGeometry x="0" y="24" width="275" height="90" as="geometry" />
         </mxCell>
         <mxCell id="p4" value="4.0  ·  TRANSFORMATION" style="swimlane;html=1;rounded=1;arcSize=10;startSize=24;collapsible=0;fillColor=#F0FDFA;swimlaneFillColor=#FFFFFF;strokeColor=#0F766E;strokeWidth=1.7;fontFamily=Helvetica;fontSize=10;fontStyle=1;fontColor=#0F766E;swimlaneLine=1;" vertex="1" parent="1">
           <mxGeometry x="530" y="582" width="275" height="96" as="geometry" />
         </mxCell>
-        <mxCell id="p4_body" value="&lt;b&gt;Compute Contribution Share&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9.5px;color:#475569;&quot;&gt;Join D1 &amp;amp; D2 · deterministic share % per site_id&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=11.5;fontColor=#0F172A;spacing=6;" vertex="1" parent="p4">
+        <mxCell id="p4_body" value="&lt;b&gt;Compute Contribution Share&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9.5px;color:#475569;&quot;&gt;Calculate verified share % by faculty code&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=11.5;fontColor=#0F172A;spacing=6;" vertex="1" parent="p4">
           <mxGeometry x="0" y="24" width="275" height="72" as="geometry" />
         </mxCell>
         <mxCell id="p5" value="5.0  ·  SERVING" style="swimlane;html=1;rounded=1;arcSize=10;startSize=24;collapsible=0;fillColor=#F0FDFA;swimlaneFillColor=#FFFFFF;strokeColor=#0F766E;strokeWidth=1.7;fontFamily=Helvetica;fontSize=10;fontStyle=1;fontColor=#0F766E;swimlaneLine=1;" vertex="1" parent="1">
           <mxGeometry x="530" y="738" width="275" height="126" as="geometry" />
         </mxCell>
-        <mxCell id="p5_body" value="&lt;b&gt;Serve Dashboards &amp;amp; A4 Dossier&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9.5px;color:#475569;&quot;&gt;Per-group dossier &amp;amp; cross-faculty comparison&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=11.5;fontColor=#0F172A;spacing=6;" vertex="1" parent="p5">
+        <mxCell id="p5_body" value="&lt;b&gt;Serve Dashboards &amp;amp; A4 Report&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9.5px;color:#475569;&quot;&gt;Per-group A4 report &amp;amp; faculty comparison&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=11.5;fontColor=#0F172A;spacing=6;" vertex="1" parent="p5">
           <mxGeometry x="0" y="24" width="275" height="102" as="geometry" />
         </mxCell>
         <mxCell id="d1" value="" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=1;right=0;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1.6;container=1;collapsible=0;pointerEvents=1;" vertex="1" parent="1">
@@ -163,7 +163,7 @@
         <mxCell id="d1_id" value="D1" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=0;right=1;fillColor=#F1F5F9;strokeColor=#475569;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontStyle=1;fontColor=#0F766E;" vertex="1" parent="d1">
           <mxGeometry x="0" y="0" width="42" height="84" as="geometry" />
         </mxCell>
-        <mxCell id="d1_lbl" value="&lt;b&gt;Rooms &amp;amp; Tasks&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9.5px;color:#64748B;&quot;&gt;site_id, rubrics, weights, slots, status&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Helvetica;fontSize=11;fontColor=#0F172A;spacingLeft=10;spacingRight=8;" vertex="1" parent="d1">
+        <mxCell id="d1_lbl" value="&lt;b&gt;Rooms &amp;amp; Tasks&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9.5px;color:#64748B;&quot;&gt;Faculty code, rubrics, weights, slots&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Helvetica;fontSize=11;fontColor=#0F172A;spacingLeft=10;spacingRight=8;" vertex="1" parent="d1">
           <mxGeometry x="42" y="0" width="228" height="84" as="geometry" />
         </mxCell>
         <mxCell id="d2" value="" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=1;right=0;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1.6;container=1;collapsible=0;pointerEvents=1;" vertex="1" parent="1">
@@ -172,7 +172,7 @@
         <mxCell id="d2_id" value="D2" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=0;right=1;fillColor=#F1F5F9;strokeColor=#475569;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontStyle=1;fontColor=#0F766E;" vertex="1" parent="d2">
           <mxGeometry x="0" y="0" width="42" height="84" as="geometry" />
         </mxCell>
-        <mxCell id="d2_lbl" value="&lt;b&gt;Clean Work Snapshots&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9.5px;color:#64748B;&quot;&gt;Standardized &amp;amp; deduplicated activity logs&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Helvetica;fontSize=11;fontColor=#0F172A;spacingLeft=10;spacingRight=8;" vertex="1" parent="d2">
+        <mxCell id="d2_lbl" value="&lt;b&gt;Clean Work Logs&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9.5px;color:#64748B;&quot;&gt;Standardized &amp;amp; deduplicated activity logs&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Helvetica;fontSize=11;fontColor=#0F172A;spacingLeft=10;spacingRight=8;" vertex="1" parent="d2">
           <mxGeometry x="42" y="0" width="228" height="84" as="geometry" />
         </mxCell>
         <mxCell id="d3" value="" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=1;right=0;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1.6;container=1;collapsible=0;pointerEvents=1;" vertex="1" parent="1">
@@ -181,7 +181,7 @@
         <mxCell id="d3_id" value="D3" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=0;bottom=0;left=0;right=1;fillColor=#F1F5F9;strokeColor=#475569;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontStyle=1;fontColor=#0F766E;" vertex="1" parent="d3">
           <mxGeometry x="0" y="0" width="42" height="84" as="geometry" />
         </mxCell>
-        <mxCell id="d3_lbl" value="&lt;b&gt;Contribution Ledger&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9.5px;color:#64748B;&quot;&gt;Append-only verified share % by site_id&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Helvetica;fontSize=11;fontColor=#0F172A;spacingLeft=10;spacingRight=8;" vertex="1" parent="d3">
+        <mxCell id="d3_lbl" value="&lt;b&gt;Contribution Record&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9.5px;color:#64748B;&quot;&gt;Locked record of verified shares by faculty&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Helvetica;fontSize=11;fontColor=#0F172A;spacingLeft=10;spacingRight=8;" vertex="1" parent="d3">
           <mxGeometry x="42" y="0" width="228" height="84" as="geometry" />
         </mxCell>
         <mxCell id="e1_lecturer" value="&lt;div style=&quot;font-size:8.5px;color:#64748B;font-weight:700;&quot;&gt;EXTERNAL ENTITY&lt;/div&gt;&lt;b&gt;Course Lecturers&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:9px;color:#64748B;&quot;&gt;FC · FKE · FKM&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#0F172A;strokeWidth=1.65;fontFamily=Helvetica;fontSize=11.5;fontColor=#0F172A;spacing=6;" vertex="1" parent="1">
@@ -258,7 +258,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="fr1" value="Standardized tasks &amp;amp; site_id" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;strokeColor=#0F766E;strokeWidth=1.45;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;labelBorderColor=none;exitX=1;exitY=0.375;exitDx=0;exitDy=0;entryX=0;entryY=0.286;entryDx=0;entryDy=0;" edge="1" parent="1" source="p1" target="d1">
+        <mxCell id="fr1" value="Tasks &amp;amp; faculty code" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;strokeColor=#0F766E;strokeWidth=1.45;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;labelBorderColor=none;exitX=1;exitY=0.375;exitDx=0;exitDy=0;entryX=0;entryY=0.286;entryDx=0;entryDy=0;" edge="1" parent="1" source="p1" target="d1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="fr2" value="Updated availability slots" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;strokeColor=#0F766E;strokeWidth=1.45;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;labelBorderColor=none;exitX=1;exitY=0.34;exitDx=0;exitDy=0;entryX=0;entryY=0.548;entryDx=0;entryDy=0;" edge="1" parent="1" source="p2" target="d1">
@@ -295,10 +295,10 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="fr6" value="Cleaned work snapshots" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;strokeColor=#0F766E;strokeWidth=1.45;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;labelBorderColor=none;exitX=1;exitY=0.667;exitDx=0;exitDy=0;entryX=0;entryY=0.69;entryDx=0;entryDy=0;" edge="1" parent="1" source="p3" target="d2">
+        <mxCell id="fr6" value="Verified work logs" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;strokeColor=#0F766E;strokeWidth=1.45;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;labelBorderColor=none;exitX=1;exitY=0.667;exitDx=0;exitDy=0;entryX=0;entryY=0.69;entryDx=0;entryDy=0;" edge="1" parent="1" source="p3" target="d2">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="fr7" value="Cleaned work snapshots" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;strokeColor=#475569;strokeWidth=1.35;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10;fontColor=#334155;labelBackgroundColor=#FFFFFF;labelBorderColor=none;exitX=0;exitY=0.88;exitDx=0;exitDy=0;entryX=1;entryY=0.354;entryDx=0;entryDy=0;" edge="1" parent="1" source="d2" target="p4">
+        <mxCell id="fr7" value="Verified work logs" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;strokeColor=#475569;strokeWidth=1.35;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10;fontColor=#334155;labelBackgroundColor=#FFFFFF;labelBorderColor=none;exitX=0;exitY=0.88;exitDx=0;exitDy=0;entryX=1;entryY=0.354;entryDx=0;entryDy=0;" edge="1" parent="1" source="d2" target="p4">
           <mxGeometry relative="1" as="geometry" x="0.35" y="0">
             <Array as="points">
               <mxPoint x="925" y="504" />
@@ -306,10 +306,10 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="fr8" value="Verified share % &amp;amp; audit log" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;strokeColor=#0F766E;strokeWidth=1.45;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;labelBorderColor=none;exitX=1;exitY=0.667;exitDx=0;exitDy=0;entryX=0;entryY=0.69;entryDx=0;entryDy=0;" edge="1" parent="1" source="p4" target="d3">
+        <mxCell id="fr8" value="Verified share % &amp;amp; log" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;strokeColor=#0F766E;strokeWidth=1.45;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;labelBorderColor=none;exitX=1;exitY=0.667;exitDx=0;exitDy=0;entryX=0;entryY=0.69;entryDx=0;entryDy=0;" edge="1" parent="1" source="p4" target="d3">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="fr9" value="Verified ledger records" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;strokeColor=#475569;strokeWidth=1.35;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10;fontColor=#334155;labelBackgroundColor=#FFFFFF;labelBorderColor=none;exitX=0;exitY=0.86;exitDx=0;exitDy=0;entryX=1;entryY=0.14;entryDx=0;entryDy=0;" edge="1" parent="1" source="d3" target="p5">
+        <mxCell id="fr9" value="Verified share records" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;strokeColor=#475569;strokeWidth=1.35;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10;fontColor=#334155;labelBackgroundColor=#FFFFFF;labelBorderColor=none;exitX=0;exitY=0.86;exitDx=0;exitDy=0;entryX=1;entryY=0.14;entryDx=0;entryDy=0;" edge="1" parent="1" source="d3" target="p5">
           <mxGeometry relative="1" as="geometry" x="0.32" y="0">
             <Array as="points">
               <mxPoint x="925" y="660" />
@@ -317,7 +317,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="fr10" value="A4 Contribution Dossier (PDF)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;strokeColor=#0F766E;strokeWidth=1.45;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;labelBorderColor=none;exitX=1;exitY=0.286;exitDx=0;exitDy=0;entryX=0;entryY=0.676;entryDx=0;entryDy=0;" edge="1" parent="1" source="p5" target="e1_lecturer">
+        <mxCell id="fr10" value="A4 Contribution Report (PDF)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;strokeColor=#0F766E;strokeWidth=1.45;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;labelBorderColor=none;exitX=1;exitY=0.286;exitDx=0;exitDy=0;entryX=0;entryY=0.676;entryDx=0;entryDy=0;" edge="1" parent="1" source="p5" target="e1_lecturer">
           <mxGeometry relative="1" as="geometry" x="0.26" y="0" />
         </mxCell>
         <mxCell id="fr10b" value="Cross-Faculty Comparison&lt;br&gt;Dashboard" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;strokeColor=#0F766E;strokeWidth=1.45;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10;fontColor=#0F172A;labelBackgroundColor=#FFFFFF;labelBorderColor=none;exitX=1;exitY=0.81;exitDx=0;exitDy=0;entryX=0;entryY=0.412;entryDx=0;entryDy=0;" edge="1" parent="1" source="p5" target="e1_coord">
@@ -334,7 +334,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="fr12" value="Verified snapshot refs" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;strokeColor=#475569;strokeWidth=1.35;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10;fontColor=#334155;labelBackgroundColor=#FFFFFF;labelBorderColor=none;exitX=0.79;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.54;entryDx=0;entryDy=0;" edge="1" parent="1" source="d2" target="p5">
+        <mxCell id="fr12" value="Work log links" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;strokeColor=#475569;strokeWidth=1.35;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10;fontColor=#334155;labelBackgroundColor=#FFFFFF;labelBorderColor=none;exitX=0.79;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.54;entryDx=0;entryDy=0;" edge="1" parent="1" source="d2" target="p5">
           <mxGeometry relative="1" as="geometry" x="0.36" y="0">
             <Array as="points">
               <mxPoint x="1283" y="528" />
@@ -345,7 +345,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="fr13" value="Tasks &amp;amp; site_id metadata" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;strokeColor=#475569;strokeWidth=1.35;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10;fontColor=#334155;labelBackgroundColor=#FFFFFF;labelBorderColor=none;exitX=0.88;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="d1" target="p5">
+        <mxCell id="fr13" value="Tasks &amp;amp; room details" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=7;strokeColor=#475569;strokeWidth=1.35;endArrow=block;endFill=1;fontFamily=Helvetica;fontSize=10;fontColor=#334155;labelBackgroundColor=#FFFFFF;labelBorderColor=none;exitX=0.88;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="d1" target="p5">
           <mxGeometry relative="1" as="geometry" x="0.46" y="0">
             <Array as="points">
               <mxPoint x="1308" y="218" />
@@ -355,7 +355,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="l1_gov" value="&lt;b style=&quot;color:#0F766E;&quot;&gt;GOVERNANCE &amp;amp; PDPA (ALL STAGES):&lt;/b&gt;&amp;nbsp;&amp;nbsp;&lt;b&gt;Owners:&lt;/b&gt; Faculty Lecturers &amp;nbsp;|&amp;nbsp; &lt;b&gt;Stewards:&lt;/b&gt; Faculty Coordinators &amp;nbsp;|&amp;nbsp; &lt;b&gt;Custodian:&lt;/b&gt; UTM IT Unit &amp;nbsp;|&amp;nbsp; &lt;b&gt;Access:&lt;/b&gt; Role-Based by site_id &amp;nbsp;|&amp;nbsp; &lt;b&gt;PDPA:&lt;/b&gt; Consent Notice &amp;amp; SHA-256 Anonymization" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#0F766E;strokeWidth=1.25;align=left;verticalAlign=middle;spacingLeft=14;spacingRight=12;fontFamily=Helvetica;fontSize=10;fontColor=#0F172A;" vertex="1" parent="1">
+        <mxCell id="l1_gov" value="&lt;b style=&quot;color:#0F766E;&quot;&gt;GOVERNANCE &amp;amp; PDPA (ALL STAGES):&lt;/b&gt;&amp;nbsp;&amp;nbsp;&lt;b&gt;Owners:&lt;/b&gt; Course Lecturers &amp;nbsp;|&amp;nbsp; &lt;b&gt;Stewards:&lt;/b&gt; Faculty Coordinators &amp;nbsp;|&amp;nbsp; &lt;b&gt;Custodian:&lt;/b&gt; UTM IT Unit &amp;nbsp;|&amp;nbsp; &lt;b&gt;Access:&lt;/b&gt; Role-based by faculty &amp;nbsp;|&amp;nbsp; &lt;b&gt;PDPA:&lt;/b&gt; Consent &amp;amp; hidden student IDs" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#0F766E;strokeWidth=1.25;align=left;verticalAlign=middle;spacingLeft=14;spacingRight=12;fontFamily=Helvetica;fontSize=10;fontColor=#0F172A;" vertex="1" parent="1">
           <mxGeometry x="40" y="944" width="1440" height="42" as="geometry" />
         </mxCell>
         <mxCell id="l1_leg_bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#E2E8F0;strokeWidth=1;" vertex="1" parent="1">
