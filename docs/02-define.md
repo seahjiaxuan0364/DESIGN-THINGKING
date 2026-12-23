@@ -12,9 +12,10 @@
 **Registered Campus Problem (Starting Context):**
 > "UTM students face uneven workloads and free-riding in group projects because progress is scattered across tools. Without objective contribution data, deadlines slip and peer grading is unfair."
 
-**Re-framed Point-of-View (POV) Statement (Evidence-Backed):**
+**Re-framed Point-of-View (POV) & Data Problem Statement (Evidence-Backed):**
 - **POV Template:** `[User] needs a way to [verb / need] because [surprising insight from UTM research].`
-> _[Write team's re-framed POV statement here]_
+- **Data Problem Prompt:** _State what data already exists across faculties, why combining or trusting it fails today, and where data is retyped, delayed, duplicated, or lost._
+> _[Write team's re-framed POV and data problem statement here]_
 
 **How Might We (HMW) Questions:**
 - _[HMW 1]_

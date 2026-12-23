@@ -12,7 +12,7 @@
 <!-- Define the test environment, participant criteria, and task scenarios before running sessions. -->
 
 - **Test Period:** _[DD MMM YYYY – DD MMM YYYY]_
-- **Prototype Tested:** Figma Interactive Prototype — JomKerja (_[Insert Figma link]_)
+- **Prototype Tested:** [Figma Interactive Prototype — JomKerja](https://www.figma.com/proto/XTq5hgKjSCTvnDoUXtBeXt?node-id=6-2&starting-point-node-id=6-2) & [Multi-Faculty Comparison Dashboard](../assets/diagrams/faculty-comparison-dashboard.png)
 - **Facilitator(s):** _[Member name(s)]_
 - **Evidence Photos Slot:** `![Usability Test](../assets/evidence/usability-test-01.jpg)`
 
@@ -20,6 +20,7 @@
 - Let users experience the prototype without explaining it first.
 - Observe what they do and ask open-ended "why" questions.
 - Prototype as if you are right, test as if you are wrong — use findings to refine the prototype or redefine the problem.
+- **Multi-Site Accuracy Check (Data Engineering):** Test with users from different faculties/courses — can they find their answer, do the figures match their records, and what template/rule/dashboard changes are needed?
 
 | Task # | Scenario / Prompt Given to Participant | Expected Outcome / Success Criteria | Metric Tracked (e.g., Completion, Time, Rating) |
 |---|---|---|---|

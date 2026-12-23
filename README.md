@@ -35,7 +35,7 @@ Our project applies the five-stage Design Thinking process (*Empathize, Define, 
 | **Lecturer** | Assoc. Prof. Dr. Mohd Shahizan Othman |
 | **Section & Group** | Section 03 · Group S03-G7 (*Tech Titans*) |
 | **Registered Project Title** | Group Assignment & Contribution Workspace |
-| **Prototype Platform** | Figma Interactive Prototype — *JomKerja* ([High-Fi Prototype](https://www.figma.com/proto/XTq5hgKjSCTvnDoUXtBeXt?node-id=6-2&starting-point-node-id=6-2) · [Low-Fi Wireframes](https://www.figma.com/proto/XTq5hgKjSCTvnDoUXtBeXt?node-id=5-2&starting-point-node-id=5-2) · [Editable DFD](assets/diagrams/jomkerja-dfd-level0-level1.drawio)) |
+| **Prototype Platform** | Figma Interactive Prototype — *JomKerja* ([High-Fi Prototype](https://www.figma.com/proto/XTq5hgKjSCTvnDoUXtBeXt?node-id=6-2&starting-point-node-id=6-2) · [Low-Fi Wireframes](https://www.figma.com/proto/XTq5hgKjSCTvnDoUXtBeXt?node-id=5-2&starting-point-node-id=5-2) · [Editable DFD](assets/diagrams/jomkerja-dfd-level0-level1.drawio) · [Sample Data](assets/data/)) |
 
 ## Registered Campus Problem
 
@@ -85,7 +85,8 @@ Each phase template below contains structured headings, rubric prompts, and empt
 │   ├── ISSUE_TEMPLATE/                # Task & user-research issue templates
 │   └── PULL_REQUEST_TEMPLATE.md       # PR checklist
 ├── assets/
-│   ├── diagrams/                      # DFDs, personas, user journey maps
+│   ├── data/                          # Simulated multi-faculty raw & cleaned CSV datasets
+│   ├── diagrams/                      # DFDs, personas, user journey maps, comparison dashboard
 │   ├── evidence/                      # Survey charts, interview & observation proof
 │   ├── screenshots/                   # Low-fi wireframes & Figma prototype captures
 │   └── team/                          # Member portraits for report cover & slides

@@ -26,6 +26,17 @@
 - _[Add key takeaway 2]_
 - _[Add key takeaway 3]_
 
+### Data Source Inventory (Multi-Site Data Engineering Element)
+
+<!-- Ask students and lecturers across two or more faculties (e.g., FC, FKE, FKM) what data they record, in what format, and how often. -->
+
+| Data Source | Site / Faculty | Data Owner | Format | Frequency |
+|---|---|---|---|---|
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+
 ---
 
 ## 2. Interview & Survey Q&A Log

@@ -35,7 +35,7 @@
 
 ## 2. Data-Based Solution Comparison (3–5 Ideas)
 
-<!-- Compare 3 to 5 distinct data-driven solutions on how they collect, process, and present contribution data, plus pros, cons, and feasibility. -->
+<!-- Compare 3 to 5 distinct data-driven solutions on how data flows from multiple sites (FC, FKE, FKM) to users with the least manual work, plus pros, cons, and Three Lenses feasibility. -->
 
 | Idea # | Solution Concept | Data Inputs & Processing | Pros | Cons / Risks | Three Lenses (Desirable / Feasible / Viable) | Feasibility & Impact |
 |---|---|---|---|---|---|---|
