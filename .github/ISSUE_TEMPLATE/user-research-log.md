@@ -25,4 +25,4 @@ assignees: ""
 ## Next Actions
 - [ ] Findings added to `docs/01-empathize.md` or `docs/05-test.md`
 - [ ] Evidence files uploaded to `assets/evidence/`
-- [ ] Activity logged in root `Log activity`
+- [ ] Activity logged in root `LOG_ACTIVITY.md`

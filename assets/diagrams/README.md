@@ -16,4 +16,4 @@ Store clean, high-resolution diagrams referenced in `docs/` and the final SCST11
 
 - Prefer `.png` or `.svg` at readable resolution (minimum 1200 px wide for report figures).
 - Use lowercase hyphenated filenames with no spaces.
-- Cite every uploaded diagram in its corresponding `docs/` file and log the upload in root [`Log activity`](../../Log%20activity).
+- Cite every uploaded diagram in its corresponding `docs/` file and log the upload in root [`LOG_ACTIVITY.md`](../../LOG_ACTIVITY.md).

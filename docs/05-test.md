@@ -67,4 +67,4 @@
 <!-- Record final validation check across all five Design Thinking stages prior to report and Pecha Kucha submission. -->
 
 - **End-of-Project Assessment Note:** _[Summarize how testing validated or refined the problem-solution fit]_
-- **Logged in [`Log activity`](../Log%20activity):** [ ] Yes
+- **Logged in [`LOG_ACTIVITY.md`](../LOG_ACTIVITY.md):** [ ] Yes

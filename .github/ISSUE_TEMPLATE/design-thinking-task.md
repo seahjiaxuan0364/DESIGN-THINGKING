@@ -26,7 +26,7 @@ assignees: ""
 - [ ] Real team data / evidence collected (no placeholder text left behind)
 - [ ] Supporting visuals uploaded to `assets/` (if applicable)
 - [ ] Relevant phase document in `docs/` updated
-- [ ] Activity row added to root `Log activity`
+- [ ] Activity row added to root `LOG_ACTIVITY.md`
 
 ## Due Date
 <!-- Target completion date -->

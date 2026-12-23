@@ -16,5 +16,5 @@ Closes #
 ## Verification Checklist
 - [ ] Content is original team work backed by real UTM data/evidence
 - [ ] Images and diagrams are placed in the appropriate `assets/` subfolder and render properly
-- [ ] Root `Log activity` has been updated with this contribution
+- [ ] Root `LOG_ACTIVITY.md` has been updated with this contribution
 - [ ] No temporary, sensitive, or unrelated files are included

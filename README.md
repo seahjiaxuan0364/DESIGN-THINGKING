@@ -15,7 +15,7 @@ Faculty of Computing, Universiti Teknologi Malaysia (UTM) · Semester 1, 2026/20
 ![Section: 03](https://img.shields.io/badge/section-03-57534E)
 ![Prototype: Figma Interactive](https://img.shields.io/badge/prototype-Figma%20Interactive-0F766E)
 
-[Prototype Docs](docs/04-prototype.md) · [Phase Docs](docs/01-empathize.md) · [Activity Log](Log%20activity) · [Report](report/README.md) · [Slides](slides/README.md) · [Issues](../../issues)
+[Prototype Docs](docs/04-prototype.md) · [Phase Docs](docs/01-empathize.md) · [Activity Log](LOG_ACTIVITY.md) · [Report](report/README.md) · [Slides](slides/README.md) · [Issues](../../issues)
 
 </div>
 
@@ -99,7 +99,7 @@ Each phase template below contains structured headings, rubric prompts, and empt
 │   └── 06-reflections.md              # Individual reflections skeleton
 ├── report/                            # Final report submission guide & S03-G7.pdf slot
 ├── slides/                            # Pecha Kucha slides guide & PDF slot
-├── Log activity                       # Official SCST1133 team activity log
+├── LOG_ACTIVITY.md                    # Official SCST1133 team activity log
 └── README.md                          # Project overview & navigation
 ```
 
@@ -107,5 +107,5 @@ Each phase template below contains structured headings, rubric prompts, and empt
 
 1. **Track work with Issues** — Open or claim a task using the [Design Thinking Task](.github/ISSUE_TEMPLATE/design-thinking-task.md) or [User Research Log](.github/ISSUE_TEMPLATE/user-research-log.md) issue template before starting work.
 2. **Place files in the right folders** — Write phase notes in [`docs/`](docs/), upload diagrams/photos/screenshots to the matching subfolder in [`assets/`](assets/), and put final PDFs in [`report/`](report/) or [`slides/`](slides/).
-3. **Log every contribution** — Add a dated row to the root [`Log activity`](Log%20activity) table with the phase, member name, task, source/tool used, and GitHub link.
+3. **Log every contribution** — Add a dated row to the root [`LOG_ACTIVITY.md`](LOG_ACTIVITY.md) table with the phase, member name, task, source/tool used, and GitHub link.
 4. **Submit via Pull Request** — Use the [Pull Request template](.github/PULL_REQUEST_TEMPLATE.md) so teammates can review changes against the SCST1133 rubric before merging.

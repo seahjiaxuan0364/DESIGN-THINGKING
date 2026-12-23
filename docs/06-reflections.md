@@ -61,7 +61,7 @@
 
 ## Team Task Distribution Summary
 
-<!-- Summarize each member's responsibilities across the five phases, report, video, and Pecha Kucha slides, aligned with root Log activity. -->
+<!-- Summarize each member's responsibilities across the five phases, report, video, and Pecha Kucha slides, aligned with root LOG_ACTIVITY.md. -->
 
 | Member | Primary Responsibilities | Key Outputs / Links |
 |---|---|---|

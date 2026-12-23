@@ -68,4 +68,4 @@
 <!-- Verify that the selected solution clearly maps to data flows and testable user tasks before prototyping. -->
 
 - **Checklist / Readiness Note:** _[Fill in team review notes before starting Phase 4]_
-- **Logged in [`Log activity`](../Log%20activity):** [ ] Yes
+- **Logged in [`LOG_ACTIVITY.md`](../LOG_ACTIVITY.md):** [ ] Yes

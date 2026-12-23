@@ -16,4 +16,4 @@ Store raw and summarized proof from UTM user research, brainstorming, and usabil
 
 - Anonymize respondent names, matric numbers, and personal emails before uploading.
 - Compress large phone photos (target under 2 MB per image) so GitHub renders them quickly.
-- Log all uploaded evidence in root [`Log activity`](../../Log%20activity).
+- Log all uploaded evidence in root [`LOG_ACTIVITY.md`](../../LOG_ACTIVITY.md).

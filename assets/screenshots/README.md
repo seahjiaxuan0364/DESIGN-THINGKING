@@ -16,4 +16,4 @@ Store low-fidelity wireframe captures and interactive **Figma (JomKerja)** proto
 
 - Capture clean desktop or mobile views without unrelated browser tabs or personal data.
 - Keep filenames descriptive and lowercase (`kebab-case.png`).
-- Reference every screenshot in `docs/04-prototype.md` and log updates in root [`Log activity`](../../Log%20activity).
+- Reference every screenshot in `docs/04-prototype.md` and log updates in root [`LOG_ACTIVITY.md`](../../LOG_ACTIVITY.md).

@@ -134,4 +134,4 @@ Sample files: [`sample-contributions-raw.csv`](../assets/data/sample-contributio
   - [x] Balanced Multi-Faculty Level-0 and Level-1 Data Flow Diagrams covering all 5 lifecycle stages (`Generation → Ingestion → Storage → Transformation → Serving`) plus Governance and PDPA, with editable `.drawio` source saved.
   - [x] Standard `site_id` template, ingestion plan, 6 data cleaning rules, raw/clean sample CSVs, Governance/PDPA table, and 4K Multi-Faculty Comparison Dashboard completed.
   - [x] 10-screen clickable High-Fi Figma prototype verified (`92` active links, `0` broken links) and ready for Phase 5 testing with UTM students across faculties.
-- **Logged in [`Log activity`](../Log%20activity):** [x] Yes
+- **Logged in [`LOG_ACTIVITY.md`](../LOG_ACTIVITY.md):** [x] Yes

@@ -78,4 +78,4 @@
 <!-- Confirm that every need is grounded in real Empathize evidence and stated as a verb before generating solution ideas. -->
 
 - **Checklist / Readiness Note:** _[Fill in team review notes before starting Phase 3]_
-- **Logged in [`Log activity`](../Log%20activity):** [ ] Yes
+- **Logged in [`LOG_ACTIVITY.md`](../LOG_ACTIVITY.md):** [ ] Yes

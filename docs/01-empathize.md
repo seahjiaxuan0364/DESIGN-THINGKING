@@ -105,4 +105,4 @@
 <!-- Document how the team verified readiness to move into Define (e.g., sufficient student responses, clear recurring patterns, evidence archived). -->
 
 - **Checklist / Readiness Note:** _[Fill in team review notes before starting Phase 2]_
-- **Logged in [`Log activity`](../Log%20activity):** [ ] Yes
+- **Logged in [`LOG_ACTIVITY.md`](../LOG_ACTIVITY.md):** [ ] Yes
