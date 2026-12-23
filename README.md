@@ -45,9 +45,9 @@ Our project applies the five-stage Design Thinking process (*Empathize, Define, 
 
 | No | Member Name | Matric Number | Role / Focus |
 |---|---|---|---|
-| 1 | Muhammad Amir Mujahid Nasrullah bin Imam Sunaryo | A26CS0203  | Leader |
+| 1 | Muhammad Amir Mujahid Nasrullah bin Imam Sunaryo | A26CS0203 | Leader · Prototype & Data Engineering Lead |
 | 2 | Nur Amni Najiha binti Nor Hizam | | |
-| 3 | Seah Jia Xuan |A26CS0364  | Project Assistant |
+| 3 | Seah Jia Xuan | A26CS0364 | Project Assistant · Empathize & Define Lead |
 | 4 | Siti Nuraishah binti Mohd Hatta | | |
 
 ## Deliverables & Deadlines
@@ -91,12 +91,12 @@ Each phase template below contains structured headings, rubric prompts, and empt
 │   ├── screenshots/                   # Low-fi wireframes & Figma prototype captures
 │   └── team/                          # Member portraits for report cover & slides
 ├── docs/
-│   ├── 01-empathize.md                # Phase 1 skeleton
-│   ├── 02-define.md                   # Phase 2 skeleton
-│   ├── 03-ideate.md                   # Phase 3 skeleton
-│   ├── 04-prototype.md                # Phase 4 skeleton
-│   ├── 05-test.md                     # Phase 5 skeleton
-│   └── 06-reflections.md              # Individual reflections skeleton
+│   ├── 01-empathize.md                # Phase 1: UTM survey (n = 37), interviews & data sources
+│   ├── 02-define.md                   # Phase 2: POV, Jason Lim persona, journey map & needs
+│   ├── 03-ideate.md                   # Phase 3: 5-option data comparison table & ideation slot
+│   ├── 04-prototype.md                # Phase 4: Wireframes, multi-faculty DFD, CSVs & Figma
+│   ├── 05-test.md                     # Phase 5: 5-task test protocol & feedback slot
+│   └── 06-reflections.md              # Individual reflections (Q1–Q3) & task summary
 ├── report/                            # Final report submission guide & S03-G7.pdf slot
 ├── slides/                            # Pecha Kucha slides guide & PDF slot
 ├── LOG_ACTIVITY.md                    # Official SCST1133 team activity log

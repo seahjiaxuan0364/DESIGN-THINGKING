@@ -37,13 +37,13 @@
 
 <!-- Compare 3 to 5 distinct data-driven solutions on how data flows from multiple sites (FC, FKE, FKM) to users with the least manual work, plus pros, cons, and Three Lenses feasibility. -->
 
-| Idea # | Solution Concept | Data Inputs & Processing | Pros | Cons / Risks | Three Lenses (Desirable / Feasible / Viable) | Feasibility & Impact |
+| Idea # | Solution Concept | Data Inputs & Processing | Pros | Cons / Risks | Three Lenses (Desirable / Feasible / Viable) | Weighted Score (Scale 1–5) |
 |---|---|---|---|---|---|---|
-| 1 | | | | | | |
-| 2 | | | | | | |
-| 3 | | | | | | |
-| 4 | | | | | | |
-| 5 | | | | | | |
+| **1** | **WhatsApp Contribution Bot** | Chat check-in messages parsed into a simple tally | Zero setup; uses WhatsApp (`78.4%`) | Self-reported replies only; no GitHub/Docs/Figma proof or lecturer report | Desirable: Low · Feasible: High · Viable: Low | **2.50** (4th) |
+| **2** | **Shared Excel Weighted Tracker** | Manual spreadsheet rows updated by group leaders across faculties | Familiar format; simple weighted formula | High manual retyping; broken formats and conflicting copies across sites | Desirable: Low · Feasible: High · Viable: Medium | **2.40** (5th) |
+| **3** | **UTM e-Learning Peer Plugin** | End-of-semester peer rating forms exported from UTM e-Learning | Direct lecturer integration | End-of-term memory only; no live task tracking or multi-tool work logs | Desirable: Medium · Feasible: Medium · Viable: High | **2.70** (2nd) |
+| **4** | **GitHub-Only Commit Dashboard** | Automated read-only GitHub API commit & PR counts | Objective code logs with low manual entry | Fits Computing (`FC`) only; excludes `FKE`/`FKM` Docs, CAD, and Excel work | Desirable: Low · Feasible: Medium · Viable: Low | **2.65** (3rd) |
+| **5** | **JomKerja Unified Workspace (Selected)** | Room tasks + read-only GitHub, Google Docs, Figma APIs, weekly Excel/Forms uploads & e-Learning rosters standardized by `site_id` | Connects all faculty tools; automated cleaning & PDPA privacy; A4 Lecturer Report + Cross-Faculty Dashboard | Requires initial room setup and student consent on join | Desirable: High (`83.7%` value) · Feasible: High (standard template + read-only sync) · Viable: High (scales across `FC`/`FKE`/`FKM`) | **4.80** (1st — Selected) |
 
 ![Ideation Rules, Three Lenses & Solution Evaluation Matrix](../assets/diagrams/ideation-matrix.png)
 
