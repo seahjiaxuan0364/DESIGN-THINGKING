@@ -1,0 +1,13 @@
+faculty_raw,course_code,group_id,student_name,matric_raw,source_raw,source_ref,task_weight_pct,verified_marks,status,date_raw
+Comp Science,SCST1133,S03-G7,Amir M.,a26cs0203 ,GitHub,PR #14,25,24,Approved,22/12/2026
+fc,SCST1133,S03-G7,Amir M.,A26CS0203,github api,PR #14,25,24,Approved,2026-12-22
+FC,SCST1133,S03-G7,Jia Xuan,A26CS0364,Google Docs,Rev-48,25,23,Approved,2026-12-21
+Faculty of Computing,SCST1133,S03-G7,Amni N.,a26cs0219,Figma,Ver-19,25,22,Approved,"Dec 21, 2026"
+FC,SCST1133,S03-G7,Nuraishah,A26CS0288,JomKerja App,Task-04,25,21,Approved,2026-12-22
+F.K.E,SEEE2123,E01-G3,Hafiz R., a25ke0114,Google Docs,Lab4-v3,35,31,Approved,20/12/2026
+Electrical Eng,SEEE2123,E01-G3,Mei Ling,A25KE0198,Excel Sheet,Peer-W11,35,30,Approved,2026-12-20
+fke,SEEE2123,E01-G3,Danial K.,A25KE0245,Excel Sheet,Peer-W11,30,-5,Pending,20-12-2026
+FKM ,SEMM3023,M02-G5,Farah A.,A24KM0082,Google Drive,CAD-v6.pdf,40,36,Approved,"Dec 19, 2026"
+Mech Eng,SEMM3023,M02-G5,Syafiq H.,a24km0156,Figma,Flow-07,30,27,Approved,19/12/2026
+f.k.m,SEMM3023,M02-G5,Wei Jie,A24KM0211,WhatsApp Form,Log-W11,30,9,Approved,2026-12-19
+UTM-FKE,SEEE2123,E01-G4,Aina S.,,Google Docs,Draft-02,25,20,Approved,2026-12-21
