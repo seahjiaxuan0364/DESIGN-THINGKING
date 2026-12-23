@@ -65,7 +65,7 @@
 
 | Member | Primary Responsibilities | Key Outputs / Links |
 |---|---|---|
-| **Muhammad Amir Mujahid Nasrullah bin Imam Sunaryo** | Leader · Prototype, Data Engineering & QA Lead | [docs/04-prototype.md](04-prototype.md), [Editable DFD](../assets/diagrams/jomkerja-dfd-level0-level1.drawio), [Sample CSVs](../assets/data/), [Comparison Dashboard](../assets/diagrams/faculty-comparison-dashboard.png), [Figma Prototype](https://www.figma.com/proto/XTq5hgKjSCTvnDoUXtBeXt?node-id=6-2&starting-point-node-id=6-2) |
-| **Nur Amni Najiha binti Nor Hizam** | | |
-| **Seah Jia Xuan** | Project Assistant · Repository Owner, Empathize & Define Lead | Repository setup & initial log, [docs/01-empathize.md](01-empathize.md) (`n = 37` survey & 2 interviews), [docs/02-define.md](02-define.md) (Jason Lim persona, journey map & problem statement) |
-| **Siti Nuraishah binti Mohd Hatta** | | |
+| **Muhammad Amir Mujahid Nasrullah bin Imam Sunaryo** | Leader · Prototype, Data Engineering & Report QA Lead (`#8`, `#9`, `#13`, `#14`) | [docs/04-prototype.md](04-prototype.md), [Editable DFD](../assets/diagrams/jomkerja-dfd-level0-level1.drawio), [Sample CSVs](../assets/data/), [Comparison Dashboard](../assets/diagrams/faculty-comparison-dashboard.png), [Figma Prototype](https://www.figma.com/proto/XTq5hgKjSCTvnDoUXtBeXt?node-id=6-2&starting-point-node-id=6-2) |
+| **Nur Amni Najiha binti Nor Hizam** | Test & Video Lead (`#10`, `#11`, `#15`) | [docs/05-test.md](05-test.md) (UTM multi-faculty usability testing & refinement summary), 4–5 min YouTube demonstration video |
+| **Seah Jia Xuan** | Project Assistant · Repository Owner, Empathize & Slides Lead (`#1`–`#3`, `#16`; co-drafted `#4`–`#5`) | Repository setup & initial log, [docs/01-empathize.md](01-empathize.md) (`n = 37` survey & 2 interviews), [docs/02-define.md](02-define.md) draft (Jason Lim persona & journey map), [slides/](../slides/README.md) |
+| **Siti Nuraishah binti Mohd Hatta** | Define & Ideate Lead, Team Pack & Final Links (`#4`–`#7`, `#12`, `#17`) | [docs/02-define.md](02-define.md), [docs/03-ideate.md](03-ideate.md) (brainstorming evidence & selection rationale), reflections collection & final GitHub/LinkedIn links |
