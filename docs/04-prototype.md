@@ -66,7 +66,7 @@ Every faculty (`FC`, `FKE`, `FKM`) maps into one shared schema so new faculties,
 
 | `site_id` | `course_code` | `group_id` | `member_hash` | `source_type` | `source_ref` | `task_weight_pct` | `verified_marks` | `status` | `submitted_at` | `quality_flag` |
 |---|---|---|---|---|---|---|---|---|---|---|
-| `FC` | `SCST1133` | `S03-G7` | `USR-7F2A91C4` | `GITHUB_API` | `PR #14` | `25` | `24` | `Approved` | `2026-12-22` | `VALID` |
+| `FC` | `SCST1133` | `S03-G7` | `USR-1147B62C` | `GITHUB_API` | `PR #14` | `25` | `24` | `Approved` | `2026-12-22` | `VALID` |
 
 ### Ingestion Plan
 
@@ -83,7 +83,7 @@ Full simulated sample files: [`sample-contributions-raw.csv`](../assets/data/sam
 | Quality Rule | Before Cleaning (Raw Sample) | After Cleaning (Standardized) |
 |---|---|---|
 | **Standard `site_id` codes** | `"Comp Science"`, `"fc"`, `"F.K.E"`, `"Mech Eng"` | `FC`, `FKE`, `FKM` |
-| **Matric format & PDPA hash** | `"a26cs0203 "`, `" a25ke0114"`, blank matric | Trimmed uppercase `A26CS0203` → `USR-7F2A91C4` (SHA-256); blank → `FLAG_MISSING_OR_BAD_MATRIC` |
+| **Matric format & PDPA hash** | `"a26cs0203 "`, `" a25ke0114"`, blank matric | Trimmed uppercase `A26CS0203` → `USR-1147B62C` (SHA-256); blank → `FLAG_MISSING_OR_BAD_MATRIC` |
 | **ISO-8601 dates** | `"22/12/2026"`, `"Dec 21, 2026"`, `"20-12-2026"` | `2026-12-22`, `2026-12-21`, `2026-12-20` |
 | **Deduplication** | Two identical `PR #14` rows on `2026-12-22` (`FC`, `S03-G7`) | Collapsed to `1` unique record |
 | **Mark & weight bounds** | `verified_marks = -5` (`FKE`, `E01-G3`) | Flagged `FLAG_INVALID_MARK_RANGE` before ledger commit |
