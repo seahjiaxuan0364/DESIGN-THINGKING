@@ -46,7 +46,7 @@ Our project applies the five-stage Design Thinking process (*Empathize, Define, 
 | No | Member Name | Matric Number | Role / Focus |
 |---|---|---|---|
 | 1 | Muhammad Amir Mujahid Nasrullah bin Imam Sunaryo | A26CS0203 | Leader · Prototype & Data Engineering Lead |
-| 2 | Nur Amni Najiha binti Nor Hizam | | Test & Video Lead |
+| 2 | Nur Amni Najiha binti Nor Hizam | A26CS0289 | Test & Video Lead |
 | 3 | Seah Jia Xuan | A26CS0364 | Project Assistant · Empathize & Slides Lead |
 | 4 | Siti Nuraishah binti Mohd Hatta | | Define & Ideate Lead |
 
